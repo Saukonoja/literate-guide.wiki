@@ -1,11 +1,3 @@
-## Welcome to the Glowing Dollop wiki!
-
-![Glowing Dollop](http://i.imgur.com/toCGqp9.jpg?1)
-
-##The Glowing Dollop project is brought to you by
-
- ![B-Boys](http://i.imgur.com/dbKqcRV.png?1)
-**since 2016**
 
 | What | Responsibility | Status | Other | 
 |:----:|:----:|:-----:|:-----:|:-----:|
