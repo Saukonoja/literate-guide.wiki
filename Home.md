@@ -2,7 +2,7 @@
 | What | Responsibility | Status | Other | 
 |:----:|:----:|:-----:|:-----:|:-----:|
 | [Team Introduction](team-introduction) | All  | Done  | | |
-| [Project Planning](project-planning) | Timo Saukonoja | | | |
+|| [Project Planning](project-planning) | Timo Saukonoja | | | |
 | [Communication Plan](Communication Plan) | Joel Kortelainen | Done  | | |
 | [Risk Management Plan](Risk Management Plan) | All  | | | |
 | [Contract](Contract) | Joel Kortelainen | Done  | | |
